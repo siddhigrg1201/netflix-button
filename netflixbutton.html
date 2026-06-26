@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Button</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#141414;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Netflix Button */
+
+.netflix-btn{
+    background:#E50914;
+    color:white;
+    border:none;
+    outline:none;
+    padding:16px 40px;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 6px 18px rgba(229,9,20,0.45);
+}
+
+.netflix-btn:hover{
+    background:#F6121D;
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(229,9,20,0.65);
+}
+
+.netflix-btn:active{
+    transform:scale(0.96);
+}
+
+</style>
+
+</head>
+<body>
+
+<button class="netflix-btn">
+    NETFLIX
+</button>
+
+</body>
+</html>
